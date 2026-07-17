@@ -1,0 +1,19 @@
+# AWS Identity and Access Management (IAM)
+
+AWS Identity and Access Management (IAM) enables secure access to AWS resources by managing users, groups, roles, and permissions.
+
+## Key Features
+
+* Fine-grained access control
+* IAM Users
+* IAM Groups
+* IAM Roles
+* IAM Policies
+* Multi-Factor Authentication (MFA)
+
+## Best Practices
+
+* Follow the principle of least privilege.
+* Enable MFA for privileged accounts.
+* Avoid using the root user for daily tasks.
+* Use IAM Roles whenever possible instead of long-term credentials.
